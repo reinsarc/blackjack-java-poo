@@ -1,0 +1,7 @@
+<script>start("/Users/Tom/BLACKJACK/BLACKJACK/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow(".vscode",".vscode",1,96,"96 B",1763396245,"17/11/2025 17:17:25");</script>
+<script>addRow("bin","bin",1,288,"288 B",1763396700,"17/11/2025 17:25:00");</script>
+<script>addRow("lib","lib",1,64,"64 B",1763396245,"17/11/2025 17:17:25");</script>
+<script>addRow("src","src",1,160,"160 B",1763396380,"17/11/2025 17:19:40");</script>
+<script>addRow("README.md","README.md",0,708,"708 B",1763396245,"17/11/2025 17:17:25");</script>
